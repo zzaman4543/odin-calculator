@@ -1,3 +1,9 @@
+const operation = {
+    num1: null,
+    num2: null,
+    operator: null,
+};
+
 function add(num1, num2) {
     return num1 + num2;
 }
